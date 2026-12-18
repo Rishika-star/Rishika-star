@@ -12,6 +12,11 @@
 `C++` · `Python` · `Java` · `React` · `GenAI`
 
 <br/>
+<img
+  src="./assets/neon-ascii-portrait-animation.gif"
+  width="270"
+  alt="Green Matrix Portrait"
+/>
 
 <a href="https://github.com/Rishika-star">
   <img src="https://img.shields.io/badge/EXPLORE_GITHUB-0B0F0C?style=for-the-badge&logo=github&logoColor=00FF66&labelColor=0B0F0C&color=C6FF00" />
