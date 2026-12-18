@@ -1,153 +1,113 @@
-<p align="center">
- <img src="assets/projects/hero.png" width="100%" alt="GitHub Profile Banner"/>
-</p>
+<div align="center">
 
-<hr/>
+<table>
+<tr>
+<td width="62%" valign="middle">
 
-<h2 align="center">✦ GITHUB OVERVIEW ✦</h2>
+# RISHIKA
+### SOFTWARE ENGINEER · AI/ML DEVELOPER
 
-<p align="center">
-  <i>My coding journey, one commit at a time.</i>
-</p>
+**Turning ideas into intelligent, useful software.**
 
+`C++` · `Python` · `Java` · `React` · `GenAI`
 
-<p align="center">
-  <img src="profile/stats.svg" width="49%" alt="GitHub Stats"/>
-  <img src="profile/top-langs.svg" width="49%" alt="Top Languages"/>
-</p>
+<br/>
 
+<a href="https://github.com/Rishika-star">
+  <img src="https://img.shields.io/badge/EXPLORE_GITHUB-0B0F0C?style=for-the-badge&logo=github&logoColor=00FF66&labelColor=0B0F0C&color=C6FF00" />
+</a>
+<a href="#projects">
+  <img src="https://img.shields.io/badge/PROJECTS-0B0F0C?style=for-the-badge&logo=gitbook&logoColor=0B0F0C&labelColor=C6FF00&color=C6FF00" />
+</a>
+<a href="#connect">
+  <img src="https://img.shields.io/badge/CONNECT-0B0F0C?style=for-the-badge&logo=linkedin&logoColor=0B0F0C&labelColor=C6FF00&color=C6FF00" />
+</a>
 
-<hr/>
+</td>
+<td width="38%" align="center" valign="middle">
 
+<img src="./assets/rishika-green-matrix-reveal.gif" width="270" alt="Rishika — green Matrix portrait reveal" />
 
-<h2 align="center">✦ MY TECH STACK ✦</h2>
-
-<p align="center">
-  <i>Tools and technologies I'm exploring and building with.</i>
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,react,mysql,html,css,git,github&theme=dark" />
-</p>
-
-<hr/>
-
-
-
-<h2 align="center">✦ FEATURED PROJECTS ✦</h2>
-
-<p align="center">
-  <i>Ideas turned into code. Experiences turned into growth.</i>
-</p>
-
-<table align="center">
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/Rishika-star/SkillInsight">
-        <img src="assets/projects/skillinsight.png" width="100%" alt="SkillInsight Project"/>
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/Rishika-star/EmotiCore">
-        <img src="assets/projects/emoticore.png" width="100%" alt="EmotiCore Project"/>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/Rishika-star/Java-DSA-Journey">
-        <img src="assets/projects/java-dsa.png" width="100%" alt="Java DSA Journey"/>
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/Rishika-star/MySQL-DBMS-Journey">
-        <img src="assets/projects/mysql.png" width="100%" alt="MySQL DBMS Journey"/>
-      </a>
-    </td>
-  </tr>
+</td>
+</tr>
 </table>
 
-<hr/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0B0F0C&height=3" width="100%" />
 
+**CHITKARA UNIVERSITY** &nbsp; · &nbsp; **COMPUTER SCIENCE (AI & ML)** &nbsp; · &nbsp; **INDIA**
 
-<h2 align="center">✦ CURRENTLY LEARNING ✦</h2>
+<img src="https://komarev.com/ghpvc/?username=Rishika-star&style=flat-square&color=C6FF00&label=PROFILE+VIEWS" />
+&nbsp;
+<img src="https://img.shields.io/github/followers/Rishika-star?style=flat-square&color=C6FF00&labelColor=0B0F0C&logo=github&label=FOLLOWERS" />
 
-<p align="center">
-  <i>Growing through consistency, curiosity and practice.</i>
-</p>
+</div>
 
-<table align="center">
-  <tr>
-    <td width="33%" align="center">
-      <h3>⌘ DSA</h3>
-      <p>Building problem-solving skills and learning efficient algorithms.</p>
-        <p>
-             <code>JAVA</code> &nbsp; <code>DSA</code>
-        </p>
-    </td>
-    <td width="33%" align="center">
-      <h3>▤ DBMS</h3>
-      <p>Practising SQL queries, database design and data management.</p>
-         <p>
-  <code>MYSQL</code> &nbsp; <code>SQL</code>
-            </p>
-    </td>
-    <td width="33%" align="center">
-      <h3>⌘ React</h3>
-      <p>Building responsive interfaces and strengthening frontend concepts.</p>
-      <p>
-  <code>REACT</code> &nbsp; <code>CSS</code>
-</p>
-    </td>
-  </tr>
-</table>
+---
 
-<hr/>
+## `01 / ABOUT`
 
-<h2 align="center">✦ A LITTLE REMINDER ✦</h2>
+- 🎓 B.E. Computer Science & Engineering (AI & ML), **Chitkara University**
+- 💻 Software Engineer Intern at **Royal Cyber**
+- 🧩 Solved **1,900+ DSA problems** across LeetCode and GeeksforGeeks
+- 🏆 GeeksforGeeks Institute Rank 3 · HackerRank 5★ Problem Solving & SQL
+- 🌱 Currently focused on **Git, GitHub, Jenkins and DevOps**
+- 🤖 Exploring **Generative AI, RAG, embeddings and LLM applications**
 
-<p align="center">
-  <i>"Small steps every day lead to big dreams."</i>
-  <br/><br/>
-  <b>Keep Learning. Keep Building.</b>
-</p>
+## `02 / TECH ARSENAL`
 
-<hr/>
+<div align="center">
 
-<h2 align="center">✦ CONTRIBUTION ACTIVITY ✦</h2>
+<img src="https://skillicons.dev/icons?i=cpp,java,python,js,react,html,css,mysql,git,github,linux,jenkins&theme=dark" />
 
-<p align="center">
-  <i>Every commit tells a story of progress.</i>
-</p>
+</div>
 
-<!-- CONTRIBUTION_YEARS_START -->
-<p align="center"><a href="profile/contributions-2026.svg">2026</a></p>
-<p align="center"><img src="profile/contributions.svg" width="100%" alt="Yearly Contribution Graph"/></p>
-<!-- CONTRIBUTION_YEARS_END -->
+**Mainframe & enterprise:** COBOL · JCL · DB2 · VSAM · REXX · CA VISION  
+**Currently learning:** Jenkins · Docker · Kubernetes · DevOps
 
-<p align="center">
-  <sub>Consistency over perfection ✦</sub>
-</p>
+## `03 / PROJECTS`
 
-<hr/>
+| PROJECT | DESCRIPTION | STACK |
+|:--|:--|:--|
+| **React DSA Visualizer** | Interactive visualizations for algorithms and data structures. | React |
+| **C++ Compiler** | Lexical analysis, token generation, symbol table and interpreter. | C++ |
+| **CA VISION to COBOL Converter** | Python utility for conversion experiments and test-case validation. | Python |
+| **Gemini AI Chat App** | Chat interface powered by the Google Gemini API. | React · Gemini API |
 
-<h2 align="center">✦ LET'S CONNECT ✦</h2>
+*Add the individual repository links to these project titles once the repositories are public.*
 
-<p align="center">
-  <i>Always open to learning, collaboration and new opportunities.</i>
-</p>
+## `04 / GITHUB ANALYTICS`
 
-<p align="center">
-  <a href="https://github.com/Rishika-star">
-    <img src="https://img.shields.io/badge/GitHub-Rishika--star-171F35?style=for-the-badge&logo=github&logoColor=C9B6FF"/>
-  </a>
-</p>
+<div align="center">
+<img height="160" src="https://github-readme-stats.vercel.app/api?username=Rishika-star&show_icons=true&hide_border=true&bg_color=0B0F0C&title_color=C6FF00&icon_color=00FF66&text_color=E5F5E9" />
+<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rishika-star&layout=compact&hide_border=true&bg_color=0B0F0C&title_color=C6FF00&text_color=E5F5E9" />
+<br/>
+<img width="72%" src="https://streak-stats.demolab.com?user=Rishika-star&hide_border=true&background=0B0F0C&ring=C6FF00&fire=00FF66&currStreakLabel=C6FF00&sideLabels=E5F5E9&currStreakNum=E5F5E9&sideNums=E5F5E9&dates=9AA79D" />
+</div>
 
-<p align="center">
-  <b>Building. Learning. Growing.</b>
-</p>
+## `05 / CURRENT MISSION`
 
-<p align="center">
-  <sub>Made with curiosity and 💜 by Rishika</sub>
-</p>
+```text
+> mastering_git_and_github     [ IN PROGRESS ]
+> learning_jenkins             [ IN PROGRESS ]
+> exploring_docker             [ NEXT ]
+> exploring_kubernetes         [ NEXT ]
+> building_with_genai          [ ONGOING ]
+```
 
+## `06 / CONNECT`
+
+<div align="center">
+
+<a href="https://github.com/Rishika-star">
+  <img src="https://img.shields.io/badge/GITHUB-0B0F0C?style=for-the-badge&logo=github&logoColor=C6FF00" />
+</a>
+
+</div>
+
+<div align="center">
+
+### `> keep_learning(); keep_building();`
+
+**Code. Create. Repeat.** 💚
+
+</div>
