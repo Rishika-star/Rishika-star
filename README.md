@@ -1,18 +1,18 @@
-
+```markdown
 <div align="center">
 
 <table>
 <tr>
 <td width="62%" valign="middle" align="left">
 
-<h1>RISHIKA</h1>
-<h3>SOFTWARE ENGINEER · AI/ML DEVELOPER</h3>
+<h1>RISHIKA RANJAN</h1>
+<h3>COMPUTER SCIENCE · AI/ML DEVELOPER</h3>
 
-<p><b>Turning ideas into intelligent, useful software.</b></p>
+<p><b>Building intelligent solutions through code, creativity and AI.</b></p>
 
 <p>
-<code>C++</code> · <code>Python</code> · <code>Java</code> ·
-<code>React</code> · <code>GenAI</code>
+<code>Java</code> · <code>Python</code> · <code>C</code> ·
+<code>JavaScript</code> · <code>React</code> · <code>GenAI</code>
 </p>
 
 <br/>
@@ -57,34 +57,57 @@ alt="Rishika Green Matrix Portrait"/>
 
 ## `01 / ABOUT`
 
-- 🎓 B.E. Computer Science & Engineering (AI & ML), **Chitkara University**
-- 💻 Software Engineer Intern at **Royal Cyber**
-- 🧩 Solved **1,900+ DSA problems** across LeetCode and GeeksforGeeks
-- 🏆 GeeksforGeeks Institute Rank 3
-- ⭐ HackerRank 5★ Problem Solving & 5★ SQL
-- 🌱 Currently focused on **Git, GitHub, Jenkins and DevOps**
-- 🤖 Exploring **Generative AI, RAG, embeddings and LLM applications**
+- 🎓 Pursuing **B.E. in Computer Science & Engineering (AI & ML)** at **Chitkara University**.
+- 💻 Experienced in **Java, Python, C, Data Structures & Algorithms, and Software Development**.
+- 🏢 Completed a **Cyber Security & Ethical Hacking Internship at EDXcellence LLP** (March 2026 – July 2026).
+- 🧠 Passionate about problem-solving, algorithmic thinking and building practical software applications.
+- 🤖 Exploring **Generative AI, Large Language Models (LLMs), RAG, embeddings and AI-powered applications**.
+- 🎮 Worked on **EmotiCore**, an AI-powered emotion-adaptive gaming experience.
+- ☁️ Interested in AI/ML and modern software development practices.
 
 ## `02 / TECH ARSENAL`
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=cpp,java,python,js,react,html,css,mysql,git,github,linux,jenkins&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=java,python,c,js,html,css,react,nodejs,mysql,mongodb,git,github,vscode,eclipse&theme=dark"/>
 
 </div>
 
-**Mainframe & Enterprise:** COBOL · JCL · DB2 · VSAM · REXX · CA VISION
+**Programming Languages:** Java · Python · C · JavaScript
 
-**Currently Learning:** Jenkins · Docker · Kubernetes · DevOps
+**Web Development:** HTML5 · CSS3 · JavaScript · React.js · Node.js
+
+**AI / Machine Learning:** NumPy · Pandas · Matplotlib
+
+**Databases:** MySQL · MongoDB
+
+**Developer Tools:** Git · GitHub · VS Code · Eclipse · MySQL Workbench
+
+**Core Computer Science:** Data Structures & Algorithms (DSA) · Object-Oriented Programming (OOP) · DBMS · Operating Systems · Computer Networks
 
 ## `03 / PROJECTS`
 
 | PROJECT | DESCRIPTION | STACK |
 |:--|:--|:--|
-| **React DSA Visualizer** | Interactive visualizations for algorithms and data structures. | React |
-| **C++ Compiler** | Lexical analysis, token generation, symbol table and interpreter. | C++ |
-| **CA VISION to COBOL Converter** | Python utility for conversion experiments and test-case validation. | Python |
-| **Gemini AI Chat App** | Chat interface powered by Google Gemini API. | React · Gemini API |
+| **EmotiCore** | AI-powered emotion-adaptive gaming experience designed to personalize gameplay based on users' emotional states. | AI · Machine Learning |
+| **Student Record Management System** | A software application focused on managing and organizing student records. | Java · Database |
+| **Recycling Rewards Point System** | A reward-based application for managing recycling activities and associated points. | Java · MySQL |
+
+<div align="center">
+
+<a href="https://github.com/anupama-algo/EmotiCore">
+<img src="https://img.shields.io/badge/EMOTICORE-C6FF00?style=for-the-badge&logo=github&logoColor=0B0F0C"/>
+</a>
+
+<a href="https://github.com/Rishika-star/Student-Record-Management-System">
+<img src="https://img.shields.io/badge/STUDENT_RECORD_SYSTEM-C6FF00?style=for-the-badge&logo=github&logoColor=0B0F0C"/>
+</a>
+
+<a href="https://github.com/Rishika-star/Recycling-Rewards-Point-System">
+<img src="https://img.shields.io/badge/RECYCLING_REWARDS_SYSTEM-C6FF00?style=for-the-badge&logo=github&logoColor=0B0F0C"/>
+</a>
+
+</div>
 
 ## `04 / GITHUB ANALYTICS`
 
@@ -103,11 +126,11 @@ alt="Rishika Green Matrix Portrait"/>
 ## `05 / CURRENT MISSION`
 
 ```text
-> mastering_git_and_github     [ IN PROGRESS ]
-> learning_jenkins             [ IN PROGRESS ]
-> exploring_docker             [ NEXT ]
-> exploring_kubernetes         [ NEXT ]
-> building_with_genai          [ ONGOING ]
+> solving_dsa_problems          [ ONGOING ]
+> exploring_generative_ai       [ IN PROGRESS ]
+> learning_machine_learning     [ IN PROGRESS ]
+> building_real_world_projects  [ ONGOING ]
+> developing_ai_agents          [ IN PROGRESS ]
 ```
 
 ## `06 / CONNECT`
@@ -116,6 +139,18 @@ alt="Rishika Green Matrix Portrait"/>
 
 <a href="https://github.com/Rishika-star">
 <img src="https://img.shields.io/badge/GITHUB-0B0F0C?style=for-the-badge&logo=github&logoColor=C6FF00"/>
+</a>
+
+<a href="https://www.linkedin.com/in/rishika-ranjan-98a966408/">
+<img src="https://img.shields.io/badge/LINKEDIN-0B0F0C?style=for-the-badge&logo=linkedin&logoColor=C6FF00"/>
+</a>
+
+<a href="https://leetcode.com/u/ranjanrishika/">
+<img src="https://img.shields.io/badge/LEETCODE-0B0F0C?style=for-the-badge&logo=leetcode&logoColor=C6FF00"/>
+</a>
+
+<a href="mailto:ranjanrishika887@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-0B0F0C?style=for-the-badge&logo=gmail&logoColor=C6FF00"/>
 </a>
 
 </div>
@@ -127,3 +162,4 @@ alt="Rishika Green Matrix Portrait"/>
 **Code. Create. Repeat.** 💚
 
 </div>
+```
