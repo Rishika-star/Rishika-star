@@ -109,7 +109,20 @@ A reward-based application for managing recycling activities and associated poin
 
 </div>
 
-## `05 / CURRENT MISSION`
+## `05 / BADGES & ACHIEVEMENTS`
+### 🏅 LeetCode Badge Showcase
+
+<div align="center">
+
+<img src="./assets/50_1080_1080.png"
+     width="130"
+     alt="LeetCode 50 Days Badge"/>
+
+<p><b>50 Days Badge · 2026</b></p>
+
+</div>
+
+## `06 / CURRENT MISSION`
 
 - Strengthening problem-solving skills through **Data Structures & Algorithms**.
 - Exploring **Generative AI** and its real-world applications.
@@ -117,7 +130,7 @@ A reward-based application for managing recycling activities and associated poin
 - Building practical projects and AI-powered applications.
 - Learning to design and develop intelligent **AI Agents**.
 
-## `06 / CONNECT`
+## `07 / CONNECT`
 
 <div align="center">
 
