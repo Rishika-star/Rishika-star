@@ -62,7 +62,7 @@ I am pursuing **B.E. in Computer Science & Engineering (AI & ML)** at **Chitkara
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,python,c,js,react,html,css,nodejs,numpy,mysql,mongodb,git,github,vscode,eclipse&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=java,python,c,js,react,html,css,nodejs,mysql,mongodb,git,github,vscode,eclipse&theme=dark" width="100%" alt="Tech Stack"/>
 
 </div>
 
