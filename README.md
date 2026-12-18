@@ -26,7 +26,11 @@
 </td>
 <td width="38%" align="center" valign="middle">
 
-<img src="./assets/rishika-green-matrix-reveal.gif" width="270" alt="Rishika — green Matrix portrait reveal" />
+<img
+  src="https://raw.githubusercontent.com/Rishika-star/Rishika-star/main/assets/rishika-green-matrix-reveal.gif"
+  width="270"
+  alt="Rishika Matrix Portrait"
+/>
 
 </td>
 </tr>
