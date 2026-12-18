@@ -42,7 +42,6 @@ I am a Computer Science and Engineering undergraduate specializing in AI & ML at
 
 **CHITKARA UNIVERSITY · COMPUTER SCIENCE & ENGINEERING · INDIA**
 
-<img src="https://komarev.com/ghpvc/?username=Rishika-star&style=flat-square&color=C6FF00&label=PROFILE+VIEWS"/>
 
 </div>
 
