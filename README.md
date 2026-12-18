@@ -128,9 +128,9 @@ A reward-based application for managing recycling activities and associated poin
 
 <div align="center">
 
-<img src="./assets/leetcode-50-days.png"
+<img src="./assets/leetcode-50-days-original-float-spin.gif"
      width="130"
-     alt="LeetCode 50 Days Badge"/>
+     alt="LeetCode 50 Days Animated Badge"/>
 
 <p><strong>50 Days Badge · 2026</strong></p>
 
