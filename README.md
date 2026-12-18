@@ -129,6 +129,10 @@ A reward-based application for managing recycling activities and associated poin
 <img src="https://img.shields.io/badge/LEETCODE-0B0F0C?style=for-the-badge&logo=leetcode&logoColor=C6FF00"/>
 </a>
 
+<a href="https://www.geeksforgeeks.org/profile/ranjanris4xva">
+  <img src="https://img.shields.io/badge/GEEKSFORGEEKS-0B0F0C?style=for-the-badge&logo=geeksforgeeks&logoColor=C6FF00" alt="GeeksforGeeks"/>
+</a>
+
 <a href="https://www.linkedin.com/in/rishika-ranjan-98a966408/">
 <img src="https://img.shields.io/badge/LINKEDIN-0B0F0C?style=for-the-badge&logo=linkedin&logoColor=C6FF00"/>
 </a>
