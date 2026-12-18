@@ -1,4 +1,4 @@
-```markdown
+
 <div align="center">
 
 <table>
@@ -162,4 +162,3 @@ alt="Rishika Green Matrix Portrait"/>
 **Code. Create. Repeat.** 💚
 
 </div>
-```
