@@ -1,38 +1,48 @@
-
 <div align="center">
 
-# RISHIKA RANJAN
+<h1>RISHIKA RANJAN</h1>
 
-### COMPUTER SCIENCE · AI/ML DEVELOPER
+<hr width="100%"/>
 
-**Building intelligent solutions through code, creativity and AI.**
+<h2>COMPUTER SCIENCE · AI/ML DEVELOPER</h2>
 
-Java · Python · C · JavaScript · React · GenAI
+<p><strong>Building intelligent solutions through code, creativity and AI.</strong></p>
 
-<a href="https://github.com/Rishika-star">
-<img src="https://img.shields.io/badge/EXPLORE_GITHUB-0B0F0C?style=for-the-badge&logo=github&logoColor=C6FF00"/>
-</a>
-<a href="#projects">
-<img src="https://img.shields.io/badge/PROJECTS-0B0F0C?style=for-the-badge&logo=gitbook&logoColor=C6FF00"/>
-</a>
-<a href="#connect">
-<img src="https://img.shields.io/badge/CONNECT-0B0F0C?style=for-the-badge&logo=linkedin&logoColor=C6FF00"/>
-</a>
+<p>
+Java &nbsp;·&nbsp; Python &nbsp;·&nbsp; C &nbsp;·&nbsp; JavaScript &nbsp;·&nbsp; React &nbsp;·&nbsp; GenAI
+</p>
 
-<br/>
+</div>
 
 <table>
 <tr>
-<td width="65%" align="left" valign="middle">
+<td width="65%" valign="middle">
 
-### Welcome to my GitHub!
+<h2>Welcome to my GitHub!</h2>
 
-I am a Computer Science and Engineering undergraduate specializing in AI & ML at Chitkara University. I enjoy solving algorithmic problems, developing practical applications, and exploring Artificial Intelligence technologies.
+<p>
+I am a Computer Science and Engineering undergraduate specializing in AI & ML at <strong>Chitkara University</strong>. I enjoy solving algorithmic problems, developing practical applications, and exploring Artificial Intelligence technologies.
+</p>
 
-**Code. Learn. Build. Innovate.**
+<p>
+<strong>Code. Learn. Build. Innovate.</strong>
+</p>
+
+<p>
+<a href="https://github.com/Rishika-star">
+<img src="https://img.shields.io/badge/EXPLORE_GITHUB-0B0F0C?style=for-the-badge&logo=github&logoColor=00FF66&labelColor=0B0F0C&color=C6FF00" alt="Explore GitHub"/>
+</a>
+<a href="#03--projects">
+<img src="https://img.shields.io/badge/PROJECTS-0B0F0C?style=for-the-badge&logo=gitbook&logoColor=0B0F0C&labelColor=C6FF00&color=C6FF00" alt="Projects"/>
+</a>
+<a href="#07--connect">
+<img src="https://img.shields.io/badge/CONNECT-0B0F0C?style=for-the-badge&logo=linkedin&logoColor=0B0F0C&labelColor=C6FF00&color=C6FF00" alt="Connect"/>
+</a>
+</p>
 
 </td>
-<td width="35%" align="center">
+
+<td width="35%" align="center" valign="middle">
 
 <img src="./assets/neon-ascii-portrait-animation.gif" width="250" alt="Rishika Green Matrix Portrait"/>
 
@@ -40,8 +50,11 @@ I am a Computer Science and Engineering undergraduate specializing in AI & ML at
 </tr>
 </table>
 
-**CHITKARA UNIVERSITY · COMPUTER SCIENCE & ENGINEERING · INDIA**
+<div align="center">
 
+<strong>CHITKARA UNIVERSITY</strong> &nbsp;·&nbsp;
+<strong>COMPUTER SCIENCE & ENGINEERING</strong> &nbsp;·&nbsp;
+<strong>INDIA</strong>
 
 </div>
 
@@ -99,25 +112,27 @@ A reward-based application for managing recycling activities and associated poin
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Rishika-star&show_icons=true&hide_border=true&bg_color=0B0F0C&title_color=C6FF00&icon_color=00FF66&text_color=E5F5E9"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Rishika-star&show_icons=true&hide_border=true&bg_color=0B0F0C&title_color=C6FF00&icon_color=00FF66&text_color=E5F5E9" alt="GitHub Statistics"/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rishika-star&layout=compact&hide_border=true&bg_color=0B0F0C&title_color=C6FF00&text_color=E5F5E9"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rishika-star&layout=compact&hide_border=true&bg_color=0B0F0C&title_color=C6FF00&text_color=E5F5E9" alt="Most Used Languages"/>
 
 <br/><br/>
 
-<img width="72%" src="https://streak-stats.demolab.com?user=Rishika-star&hide_border=true&background=0B0F0C&ring=C6FF00&fire=00FF66&currStreakLabel=C6FF00&sideLabels=E5F5E9&currStreakNum=E5F5E9&sideNums=E5F5E9&dates=9AA79D"/>
+<img width="72%" src="https://streak-stats.demolab.com?user=Rishika-star&hide_border=true&background=0B0F0C&ring=C6FF00&fire=00FF66&currStreakLabel=C6FF00&sideLabels=E5F5E9&currStreakNum=E5F5E9&sideNums=E5F5E9&dates=9AA79D" alt="GitHub Contribution Streak"/>
 
 </div>
 
 ## `05 / BADGES & ACHIEVEMENTS`
+
 ### 🏅 LeetCode Badge Showcase
 
 <div align="center">
 
-<img src="./assets/leetcode-50-days.png"
+<img src="./assets/50_1080_1080.png"
      width="130"
-     style="transform: rotate(90deg);"
      alt="LeetCode 50 Days Badge"/>
+
+<p><strong>50 Days Badge · 2026</strong></p>
 
 </div>
 
@@ -134,23 +149,23 @@ A reward-based application for managing recycling activities and associated poin
 <div align="center">
 
 <a href="https://github.com/Rishika-star">
-<img src="https://img.shields.io/badge/GITHUB-0B0F0C?style=for-the-badge&logo=github&logoColor=C6FF00"/>
+<img src="https://img.shields.io/badge/GITHUB-0B0F0C?style=for-the-badge&logo=github&logoColor=C6FF00" alt="GitHub"/>
 </a>
 
 <a href="https://leetcode.com/u/ranjanrishika/">
-<img src="https://img.shields.io/badge/LEETCODE-0B0F0C?style=for-the-badge&logo=leetcode&logoColor=C6FF00"/>
+<img src="https://img.shields.io/badge/LEETCODE-0B0F0C?style=for-the-badge&logo=leetcode&logoColor=C6FF00" alt="LeetCode"/>
 </a>
 
 <a href="https://www.geeksforgeeks.org/profile/ranjanris4xva">
-  <img src="https://img.shields.io/badge/GEEKSFORGEEKS-0B0F0C?style=for-the-badge&logo=geeksforgeeks&logoColor=C6FF00" alt="GeeksforGeeks"/>
+<img src="https://img.shields.io/badge/GEEKSFORGEEKS-0B0F0C?style=for-the-badge&logo=geeksforgeeks&logoColor=C6FF00" alt="GeeksforGeeks"/>
 </a>
 
 <a href="https://www.linkedin.com/in/rishika-ranjan-98a966408/">
-<img src="https://img.shields.io/badge/LINKEDIN-0B0F0C?style=for-the-badge&logo=linkedin&logoColor=C6FF00"/>
+<img src="https://img.shields.io/badge/LINKEDIN-0B0F0C?style=for-the-badge&logo=linkedin&logoColor=C6FF00" alt="LinkedIn"/>
 </a>
 
 <a href="mailto:ranjanrishika887@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-0B0F0C?style=for-the-badge&logo=gmail&logoColor=C6FF00"/>
+<img src="https://img.shields.io/badge/EMAIL-0B0F0C?style=for-the-badge&logo=gmail&logoColor=C6FF00" alt="Email"/>
 </a>
 
 <br/><br/>
