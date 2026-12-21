@@ -129,8 +129,8 @@ A reward-based application for managing recycling activities and associated poin
 <div align="center">
 
 <p align="center">
-  <img src="./assets/leetcode-50-days-original-float-spin.gif" width="95" />
-  <img src="./assets/leetcode-pd-introduction-badge-spin-float.gif" width="90" />
+  <img src="./assets/leetcode-50-days-original-float-spin.gif" width="100" />
+  <img src="./assets/leetcode-pd-introduction-badge-spin-float.gif" width="100" />
 </p>
 
 </div>
