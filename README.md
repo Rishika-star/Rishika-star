@@ -118,7 +118,7 @@ A reward-based application for managing recycling activities and associated poin
 
 <br/><br/>
 
-<img width="72%" src="https://streak-stats.demolab.com?user=Rishika-star&hide_border=true&background=0B0F0C&ring=C6FF00&fire=00FF66&currStreakLabel=C6FF00&sideLabels=E5F5E9&currStreakNum=E5F5E9&sideNums=E5F5E9&dates=9AA79D" alt="GitHub Contribution Streak"/>
+<img width="72%" src="https://streak-stats.demolab.com?user=Rishika-star&hide_border=true&background=0B0F0C&ring=C6FF00&fire=00FF66&currStreakLabel=C6FF00&sideLabels=E5F5E9&currStreakNum=E5F5E9&sideNums=E5F5E9&dates=B8C0BA" alt="GitHub Contribution Streak"/>
 
 </div>
 
