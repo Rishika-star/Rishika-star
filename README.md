@@ -1,4 +1,3 @@
-
 <div align="center">
 
 <h1>RISHIKA RANJAN</h1>
@@ -31,13 +30,13 @@ I am a Computer Science and Engineering undergraduate specializing in AI & ML at
 
 <p>
 <a href="https://github.com/Rishika-star">
-<img src="https://img.shields.io/badge/EXPLORE_GITHUB-0B0F0C?style=for-the-badge&logo=github&logoColor=B8C0BA&labelColor=101312&color=B6D66A" alt="Explore GitHub"/>
+<img src="https://img.shields.io/badge/EXPLORE_GITHUB-0B0F0C?style=for-the-badge&logo=github&logoColor=00FF66&labelColor=0B0F0C&color=C6FF00" alt="Explore GitHub"/>
 </a>
 <a href="#03--projects">
-<img src="https://img.shields.io/badge/PROJECTS-303833?style=for-the-badge&logo=gitbook&logoColor=B6D66A&labelColor=303833&color=303833" alt="Projects"/>
+<img src="https://img.shields.io/badge/PROJECTS-0B0F0C?style=for-the-badge&logo=gitbook&logoColor=0B0F0C&labelColor=C6FF00&color=C6FF00" alt="Projects"/>
 </a>
 <a href="#07--connect">
-<img src="https://img.shields.io/badge/CONNECT-0B0F0C?style=for-the-badge&logo=linkedin&logoColor=101312&labelColor=B6D66A&color=B6D66A" alt="Connect"/>
+<img src="https://img.shields.io/badge/CONNECT-0B0F0C?style=for-the-badge&logo=linkedin&logoColor=0B0F0C&labelColor=C6FF00&color=C6FF00" alt="Connect"/>
 </a>
 </p>
 
@@ -113,13 +112,13 @@ A reward-based application for managing recycling activities and associated poin
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Rishika-star&show_icons=true&hide_border=true&bg_color=101312&title_color=B6D66A&icon_color=B8C0BA&text_color=E9ECE8" alt="GitHub Statistics"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Rishika-star&show_icons=true&hide_border=true&bg_color=0B0F0C&title_color=C6FF00&icon_color=00FF66&text_color=E5F5E9" alt="GitHub Statistics"/>
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rishika-star&layout=compact&hide_border=true&bg_color=101312&title_color=B6D66A&text_color=E9ECE8" alt="Most Used Languages"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rishika-star&layout=compact&hide_border=true&bg_color=0B0F0C&title_color=C6FF00&text_color=E5F5E9" alt="Most Used Languages"/>
 
 <br/><br/>
 
-<img width="72%" src="https://streak-stats.demolab.com?user=Rishika-star&hide_border=true&background=101312&ring=B6D66A&fire=B8C0BA&currStreakLabel=B6D66A&sideLabels=E9ECE8&currStreakNum=E9ECE8&sideNums=E9ECE8&dates=B8C0BA" alt="GitHub Contribution Streak"/>
+<img width="72%" src="https://streak-stats.demolab.com?user=Rishika-star&hide_border=true&background=0B0F0C&ring=C6FF00&fire=00FF66&currStreakLabel=C6FF00&sideLabels=E5F5E9&currStreakNum=E5F5E9&sideNums=E5F5E9&dates=9AA79D" alt="GitHub Contribution Streak"/>
 
 </div>
 
@@ -149,23 +148,23 @@ A reward-based application for managing recycling activities and associated poin
 <div align="center">
 
 <a href="https://github.com/Rishika-star">
-<img src="https://img.shields.io/badge/GITHUB-101312?style=for-the-badge&logo=github&logoColor=B6D66A" alt="GitHub"/>
+<img src="https://img.shields.io/badge/GITHUB-0B0F0C?style=for-the-badge&logo=github&logoColor=C6FF00" alt="GitHub"/>
 </a>
 
 <a href="https://leetcode.com/u/ranjanrishika/">
-<img src="https://img.shields.io/badge/LEETCODE-101312?style=for-the-badge&logo=leetcode&logoColor=B6D66A" alt="LeetCode"/>
+<img src="https://img.shields.io/badge/LEETCODE-0B0F0C?style=for-the-badge&logo=leetcode&logoColor=C6FF00" alt="LeetCode"/>
 </a>
 
 <a href="https://www.geeksforgeeks.org/profile/ranjanris4xva">
-<img src="https://img.shields.io/badge/GEEKSFORGEEKS-101312?style=for-the-badge&logo=geeksforgeeks&logoColor=B6D66A" alt="GeeksforGeeks"/>
+<img src="https://img.shields.io/badge/GEEKSFORGEEKS-0B0F0C?style=for-the-badge&logo=geeksforgeeks&logoColor=C6FF00" alt="GeeksforGeeks"/>
 </a>
 
 <a href="https://www.linkedin.com/in/rishika-ranjan-98a966408/">
-<img src="https://img.shields.io/badge/LINKEDIN-101312?style=for-the-badge&logo=linkedin&logoColor=B6D66A" alt="LinkedIn"/>
+<img src="https://img.shields.io/badge/LINKEDIN-0B0F0C?style=for-the-badge&logo=linkedin&logoColor=C6FF00" alt="LinkedIn"/>
 </a>
 
 <a href="mailto:ranjanrishika887@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-101312?style=for-the-badge&logo=gmail&logoColor=B6D66A" alt="Email"/>
+<img src="https://img.shields.io/badge/EMAIL-0B0F0C?style=for-the-badge&logo=gmail&logoColor=C6FF00" alt="Email"/>
 </a>
 
 <br/><br/>
